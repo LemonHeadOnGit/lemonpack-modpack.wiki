@@ -12,5 +12,3 @@
 #### Community things:
 
 > Check the [Discussions](https://github.com/LemonHeadOnGit/lemonpack-modpack/discussions) tab for more info.
-
---END--
