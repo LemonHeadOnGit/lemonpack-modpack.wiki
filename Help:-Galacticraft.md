@@ -1,1 +1,0 @@
-For Galacticraft help, as requested by the developer, please see the [Galacticraft Wiki](https://wiki.micdoodle8.com/wiki/Galacticraft).
