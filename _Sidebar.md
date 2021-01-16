@@ -2,12 +2,11 @@
 
 #### Mod additions
 
-> Since version 0.2.1, there has been one mod addition.
-- Pam's HarvestCraft.
+> Since version 0.2.2, there has been no mod additions
 
 #### General modpack news
 
-> Nothing yet.
+> v1.0 should be the next released version if nothing else happens.
 
 #### Community things:
 
